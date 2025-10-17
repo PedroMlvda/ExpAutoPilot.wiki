@@ -23,9 +23,9 @@ The OLED immediately displays the locked altitude with a padlock icon.
 The display shows heading lock status, but the actual heading-hold control logic is not yet active.
 Future versions will include a PID for roll control based on locked heading.
 
-<img width="896" height="553" alt="Screenshot 2025-10-17 155957" src="https://github.com/user-attachments/assets/3d267740-64ab-4fd9-b5bd-a4d0b0a2e489" />
-<img width="1489" height="530" alt="Screenshot 2025-10-17 155910" src="https://github.com/user-attachments/assets/928289d9-8016-4eee-9ee8-bc06b124014f" />
-<img width="1639" height="1407" alt="image" src="https://github.com/user-attachments/assets/9eebb842-fdef-4ddc-b2ff-66a3ade92708" />
+<img width="500"  alt="Screenshot 2025-10-17 155957" src="https://github.com/user-attachments/assets/3d267740-64ab-4fd9-b5bd-a4d0b0a2e489" />
+<img width="500"  alt="Screenshot 2025-10-17 155910" src="https://github.com/user-attachments/assets/928289d9-8016-4eee-9ee8-bc06b124014f" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9eebb842-fdef-4ddc-b2ff-66a3ade92708" />
 
 
 ## Key Features
