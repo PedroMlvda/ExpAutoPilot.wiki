@@ -38,7 +38,7 @@ Line 2: Altitude lock (left) and heading lock (right)
 Line 3: Servo positions (Pitch and Roll placeholder)
 Line 4: Status message (default: Autopilot : Ready.)
 
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/6da42f65-a872-488e-9dc2-43e47adb3f26" />
+<img width="2048"  alt="image" src="https://github.com/user-attachments/assets/6da42f65-a872-488e-9dc2-43e47adb3f26" />
 
 
 Altitude Lock: PID pitch control at 100 Hz
