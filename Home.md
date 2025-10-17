@@ -38,6 +38,8 @@ Line 2: Altitude lock (left) and heading lock (right)
 Line 3: Servo positions (Pitch and Roll placeholder)
 Line 4: Status message (default: Autopilot : Ready.)
 
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/6da42f65-a872-488e-9dc2-43e47adb3f26" />
+
 
 Altitude Lock: PID pitch control at 100 Hz
 GPS Altitude Filtering: EMA smoothing + quantization for stability
@@ -45,26 +47,26 @@ GPS Altitude Filtering: EMA smoothing + quantization for stability
 
 ## Hardware Requirements
 
-Arduino UNO R4 WiFi
-OLED SSD1309 (I²C)
-GPS module (NMEA, TinyGPS++)
-Servo motor for pitch control
-Push buttons for LockAlt, LockHdg, Alt+, Alt-, Trim+, Trim-
-Common ground and stable 5V supply (external recommended for servo)
+* Arduino UNO R4 WiFi
+* OLED SSD1309 (I²C)
+* GPS module (NMEA, TinyGPS++)
+* Servo motor for pitch control
+* Push buttons for LockAlt, LockHdg, Alt+, Alt-, Trim+, Trim-
+* Common ground and stable 5V supply (external recommended for servo)
 
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/46a9f480-a133-4f86-91b7-acae074674cc" />
 <img width="1639" height="1407" alt="image" src="https://github.com/user-attachments/assets/d8d91153-e8e0-4730-910a-6da26ef46dfc" />
 
 ## Wiring Summary
 
-OLED (I²C): SDA → A4, SCL → A5, VCC → 5V, GND → GND
-GPS: TX → D0 (RX1), RX → D1 (TX1), VCC → 5V, GND → GND
-Servo Pitch: Signal → D10, VCC → 5V, GND → GND
-Buttons: D2/D8/D4/D3/D6/D7 → button → GND (INPUT_PULLUP)
+* OLED (I²C): SDA → A4, SCL → A5, VCC → 5V, GND → GND
+* GPS: TX → D0 (RX1), RX → D1 (TX1), VCC → 5V, GND → GND
+* Servo Pitch: Signal → D10, VCC → 5V, GND → GND
+* Buttons: D2/D8/D4/D3/D6/D7 → button → GND (INPUT_PULLUP)
 
 
 ## Next Steps
 
-Implement heading-hold PID for roll control
-Add servo speed limiting for smoother transitions
-Introduce debug logging and telemetry options
+* Implement heading-hold PID for roll control
+* Add servo speed limiting for smoother transitions
+* Introduce debug logging and telemetry options
