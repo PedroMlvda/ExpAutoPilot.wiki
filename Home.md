@@ -38,7 +38,7 @@ Line 2: Altitude lock (left) and heading lock (right)
 Line 3: Servo positions (Pitch and Roll placeholder)
 Line 4: Status message (default: Autopilot : Ready.)
 
-<img width="2048"  alt="image" src="https://github.com/user-attachments/assets/6da42f65-a872-488e-9dc2-43e47adb3f26" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6da42f65-a872-488e-9dc2-43e47adb3f26" />
 
 
 Altitude Lock: PID pitch control at 100 Hz
@@ -54,8 +54,8 @@ GPS Altitude Filtering: EMA smoothing + quantization for stability
 * Push buttons for LockAlt, LockHdg, Alt+, Alt-, Trim+, Trim-
 * Common ground and stable 5V supply (external recommended for servo)
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/46a9f480-a133-4f86-91b7-acae074674cc" />
-<img width="1639" height="1407" alt="image" src="https://github.com/user-attachments/assets/d8d91153-e8e0-4730-910a-6da26ef46dfc" />
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/46a9f480-a133-4f86-91b7-acae074674cc" />
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/d8d91153-e8e0-4730-910a-6da26ef46dfc" />
 
 ## Wiring Summary
 
