@@ -53,7 +53,7 @@ Push buttons for LockAlt, LockHdg, Alt+, Alt-, Trim+, Trim-
 Common ground and stable 5V supply (external recommended for servo)
 
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/46a9f480-a133-4f86-91b7-acae074674cc" />
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/68385087-ae4e-4e2d-b159-e7ae16ebe857" />
+<img width="1639" height="1407" alt="image" src="https://github.com/user-attachments/assets/d8d91153-e8e0-4730-910a-6da26ef46dfc" />
 
 ## Wiring Summary
 
