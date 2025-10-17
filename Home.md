@@ -9,6 +9,8 @@ This project is the first iteration of an autopilot system designed for experime
 
 The autopilot is intended to control RC servos connected to 3D-printed trim tabs, which are available in the 3D Print section of this repository.
 
+<img width="700"  alt="image" src="https://github.com/user-attachments/assets/f680ad5c-33b4-46e1-a3de-e8ec42a94179" />
+
 ## Current Status
 This is an early-stage implementation, and not all features are fully operational yet:
 
