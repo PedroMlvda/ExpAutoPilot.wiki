@@ -3,9 +3,9 @@
 ## Overview
 This project is the first iteration of an autopilot system designed for experimental aircraft applications. It runs on an Arduino UNO R4 WiFi and integrates:
 
-### GPS-based altitude and heading monitoring
-### Servo-controlled pitch adjustments
-### A compact OLED display interface for real-time feedback
+* GPS-based altitude and heading monitoring
+* Servo-controlled pitch and Roll adjustments
+* A compact OLED display interface for real-time feedback
 
 The autopilot is intended to control RC servos connected to 3D-printed trim tabs, which are available in the 3D Print section of this repository.
 
